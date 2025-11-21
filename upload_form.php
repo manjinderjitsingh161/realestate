@@ -65,7 +65,7 @@
 <body>
 
 <div class="container">
-    <h2>Upload Image</h2>
+    <h2>Upload Imanfgndfkjne</h2>
 
     <form action="upload_action.php" method="POST" enctype="multipart/form-data">
 
